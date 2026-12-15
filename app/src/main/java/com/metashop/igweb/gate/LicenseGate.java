@@ -63,7 +63,7 @@ public final class LicenseGate implements View.OnClickListener {
 
     // ------------------------------------------------------------------ config
 
-    private static final String APPS_SCRIPT_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+    private static final String APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbylH35tywpxjg8S1srlk3Cz7arOWD1r9UdtgbrPYWfj8JmM6XvxF3So_zIjUhMc4JJplA/exec";
 
     private static final String OWNER = "milon77777778-code";
     private static final String REPO  = "IN-SHA-ALLAH";
